@@ -17,5 +17,5 @@ group :integration do
 end
 
 group :tools do
-  gem 'github_changelog_generator', '~> 1.21.0'
+  gem 'github_changelog_generator', '~> 1.22.0'
 end
